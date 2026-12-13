@@ -1,0 +1,263 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#10243a">
+  <meta name="description" content="CLINIC PREMIUM — conheça nossas especialidades e solicite informações sobre atendimento.">
+  <meta name="robots" content="index, follow">
+  <title>CLINIC PREMIUM | Cuidado em cada detalhe</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@500;600;700&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <div class="page-glow" aria-hidden="true"></div>
+
+  <header class="header">
+    <a href="#inicio" class="logo" aria-label="CLINIC PREMIUM - início">
+      <span class="logo-symbol" aria-hidden="true">✦</span>
+      <span>CLINIC <strong>PREMIUM</strong></span>
+    </a>
+
+    <button class="menu-toggle" id="menuToggle" type="button" aria-label="Abrir menu" aria-expanded="false" aria-controls="nav">
+      <span></span><span></span><span></span>
+    </button>
+
+    <nav class="nav" id="nav" aria-label="Navegação principal">
+      <a href="#inicio">Início</a>
+      <a href="#especialidades">Especialidades</a>
+      <a href="#sobre">A clínica</a>
+      <a href="#equipe">Profissionais</a>
+      <a href="#contato">Contato</a>
+      <button class="btn btn-small" type="button" onclick="openAppointment()">Solicitar atendimento</button>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero section" id="inicio">
+      <div class="hero-content reveal">
+        <div class="eyebrow"><span class="pulse" aria-hidden="true"></span> CUIDADO, ACOLHIMENTO E EXCELÊNCIA</div>
+        <h1>O cuidado que você merece começa <span>aqui.</span></h1>
+        <p class="hero-description">
+          Uma experiência de atendimento que valoriza a atenção humanizada,
+          a organização e a praticidade em cada etapa.
+        </p>
+
+        <div class="hero-actions">
+          <button class="btn" type="button" onclick="openAppointment()">Solicitar atendimento <span>↗</span></button>
+          <a href="#especialidades" class="btn btn-outline">Conheça as especialidades</a>
+        </div>
+
+        <div class="hero-highlights" aria-label="Diferenciais apresentados">
+          <div><span class="highlight-icon">✧</span><span>Atendimento acolhedor</span></div>
+          <div><span class="highlight-icon">◇</span><span>Praticidade digital</span></div>
+          <div><span class="highlight-icon">✦</span><span>Cuidado personalizado</span></div>
+        </div>
+        <small class="demo-note">Apresentação demonstrativa. Serviços, equipe e informações devem ser confirmados pela clínica.</small>
+      </div>
+
+      <div class="hero-visual reveal">
+        <div class="hero-image-frame">
+          <img src="https://images.unsplash.com/photo-1559839734-2b71ea197ec2?auto=format&fit=crop&w=1000&q=85"
+               alt="Profissional da área da saúde em ambiente clínico" fetchpriority="high">
+          <div class="image-overlay" aria-hidden="true"></div>
+        </div>
+        <div class="floating-card floating-top">
+          <span class="floating-icon" aria-hidden="true">✦</span>
+          <div><strong>Cuidado premium</strong><small>Atenção em cada detalhe</small></div>
+        </div>
+        <div class="floating-card floating-bottom">
+          <span class="status-dot" aria-hidden="true"></span>
+          <div><strong>Contato simplificado</strong><small>Fale com a equipe pelo WhatsApp</small></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="trust-bar" aria-label="Diferenciais">
+      <div><span>✧</span> Atendimento humanizado</div>
+      <div><span>✧</span> Ambiente acolhedor</div>
+      <div><span>✧</span> Praticidade no contato</div>
+      <div><span>✧</span> Atenção personalizada</div>
+    </section>
+
+    <section class="section specialties" id="especialidades">
+      <div class="section-heading reveal">
+        <span class="eyebrow">ÁREAS DE ATENDIMENTO</span>
+        <h2>Saúde e cuidado em <span>cada detalhe.</span></h2>
+        <p>Conheça algumas especialidades que podem ser apresentadas no espaço digital da clínica.</p>
+      </div>
+
+      <div class="services-grid">
+        <article class="service-card reveal">
+          <div class="service-icon" aria-hidden="true">♡</div><span class="service-number">01</span>
+          <h3>Cardiologia</h3><p>Atenção especializada à saúde do coração e do sistema cardiovascular.</p>
+          <button class="text-link" type="button" onclick="selectSpecialty('Cardiologia')">Solicitar informações <span>↗</span></button>
+        </article>
+        <article class="service-card reveal">
+          <div class="service-icon" aria-hidden="true">✧</div><span class="service-number">02</span>
+          <h3>Dermatologia</h3><p>Cuidados especializados com a saúde, prevenção e avaliação da pele.</p>
+          <button class="text-link" type="button" onclick="selectSpecialty('Dermatologia')">Solicitar informações <span>↗</span></button>
+        </article>
+        <article class="service-card reveal">
+          <div class="service-icon" aria-hidden="true">✥</div><span class="service-number">03</span>
+          <h3>Ortopedia</h3><p>Avaliação relacionada aos ossos, articulações e sistema locomotor.</p>
+          <button class="text-link" type="button" onclick="selectSpecialty('Ortopedia')">Solicitar informações <span>↗</span></button>
+        </article>
+        <article class="service-card reveal">
+          <div class="service-icon" aria-hidden="true">＋</div><span class="service-number">04</span>
+          <h3>Clínica geral</h3><p>Acompanhamento integral e atenção às necessidades gerais de saúde.</p>
+          <button class="text-link" type="button" onclick="selectSpecialty('Clínica geral')">Solicitar informações <span>↗</span></button>
+        </article>
+        <article class="service-card reveal">
+          <div class="service-icon" aria-hidden="true">❋</div><span class="service-number">05</span>
+          <h3>Nutrição</h3><p>Orientação alimentar e acompanhamento para hábitos saudáveis.</p>
+          <button class="text-link" type="button" onclick="selectSpecialty('Nutrição')">Solicitar informações <span>↗</span></button>
+        </article>
+        <article class="service-card reveal">
+          <div class="service-icon" aria-hidden="true">☼</div><span class="service-number">06</span>
+          <h3>Psicologia</h3><p>Acolhimento e acompanhamento voltados ao bem-estar emocional.</p>
+          <button class="text-link" type="button" onclick="selectSpecialty('Psicologia')">Solicitar informações <span>↗</span></button>
+        </article>
+      </div>
+      <p class="demo-disclaimer">As especialidades exibidas são exemplos demonstrativos e devem ser ajustadas aos serviços realmente oferecidos.</p>
+    </section>
+
+    <section class="section about" id="sobre">
+      <div class="about-image reveal">
+        <img src="https://images.unsplash.com/photo-1576091160399-112ba8d25d1d?auto=format&fit=crop&w=1000&q=85"
+             alt="Profissionais da saúde em ambiente de atendimento" loading="lazy">
+        <div class="about-image-caption"><span>CLINIC PREMIUM</span><strong>Seu bem-estar em primeiro lugar.</strong></div>
+      </div>
+      <div class="about-content reveal">
+        <span class="eyebrow">SOBRE A CLÍNICA</span>
+        <h2>Mais do que atendimento. <span>Uma experiência de cuidado.</span></h2>
+        <p>
+          A CLINIC PREMIUM apresenta um conceito de atendimento que combina
+          acolhimento, organização e praticidade para colocar as pessoas no centro
+          de cada experiência.
+        </p>
+        <div class="feature-list">
+          <div><span aria-hidden="true">✓</span><div><strong>Atendimento humanizado</strong><small>Respeito e atenção em cada etapa.</small></div></div>
+          <div><span aria-hidden="true">✓</span><div><strong>Informações organizadas</strong><small>Conteúdo da clínica em um só lugar.</small></div></div>
+          <div><span aria-hidden="true">✓</span><div><strong>Praticidade digital</strong><small>Contato e solicitação pelo WhatsApp.</small></div></div>
+        </div>
+        <button class="btn" type="button" onclick="openAppointment()">Fale com a clínica <span>↗</span></button>
+      </div>
+    </section>
+
+    <section class="section team" id="equipe">
+      <div class="section-heading reveal">
+        <span class="eyebrow">PROFISSIONAIS</span>
+        <h2>Uma equipe que inspira <span>confiança.</span></h2>
+        <p>Perfis ilustrativos utilizados para demonstrar a apresentação dos profissionais.</p>
+      </div>
+      <div class="team-grid">
+        <article class="doctor-card reveal">
+          <div class="doctor-image"><img src="https://images.unsplash.com/photo-1612349317150-e413f6a5b16d?auto=format&fit=crop&w=700&q=85" alt="Retrato ilustrativo de profissional da saúde" loading="lazy"></div>
+          <div class="doctor-info"><span>PERFIL ILUSTRATIVO</span><h3>Dr. Rafael Martins</h3><p>Clínica geral</p></div>
+        </article>
+        <article class="doctor-card reveal">
+          <div class="doctor-image"><img src="https://images.unsplash.com/photo-1594824476967-48c8b964273f?auto=format&fit=crop&w=700&q=85" alt="Retrato ilustrativo de profissional da saúde" loading="lazy"></div>
+          <div class="doctor-info"><span>PERFIL ILUSTRATIVO</span><h3>Dra. Camila Oliveira</h3><p>Dermatologia</p></div>
+        </article>
+        <article class="doctor-card reveal">
+          <div class="doctor-image"><img src="https://images.unsplash.com/photo-1622253692010-333f2da6031d?auto=format&fit=crop&w=700&q=85" alt="Retrato ilustrativo de profissional da saúde" loading="lazy"></div>
+          <div class="doctor-info"><span>PERFIL ILUSTRATIVO</span><h3>Dr. Lucas Almeida</h3><p>Cardiologia</p></div>
+        </article>
+      </div>
+      <p class="demo-disclaimer">Nomes, imagens e especialidades são ilustrativos. Substitua-os por informações reais e autorizadas antes da publicação.</p>
+    </section>
+
+    <section class="appointment-banner reveal">
+      <div>
+        <span class="eyebrow">FALE COM A NOSSA EQUIPE</span>
+        <h2>O primeiro contato pode ser simples e rápido.</h2>
+        <p>Envie uma solicitação e continue a conversa pelo WhatsApp.</p>
+      </div>
+      <button class="btn btn-light" type="button" onclick="openAppointment()">Solicitar atendimento <span>↗</span></button>
+      <div class="banner-decoration" aria-hidden="true">✦</div>
+    </section>
+
+    <section class="section contact" id="contato">
+      <div class="contact-info reveal">
+        <span class="eyebrow">FALE CONOSCO</span>
+        <h2>Estamos prontos para <span>ouvir você.</span></h2>
+        <p>Entre em contato para obter informações sobre os serviços e horários.</p>
+        <div class="contact-item"><span aria-hidden="true">⌖</span><div><strong>Endereço</strong><p>Endereço da clínica a definir</p></div></div>
+        <div class="contact-item"><span aria-hidden="true">◷</span><div><strong>Horário de atendimento</strong><p>Segunda a sexta — horário a definir</p></div></div>
+        <div class="contact-item"><span aria-hidden="true">✉</span><div><strong>E-mail</strong><p>Contato a configurar</p></div></div>
+        <button class="btn" type="button" onclick="contactWhatsApp()">Conversar pelo WhatsApp <span>↗</span></button>
+      </div>
+      <div class="contact-panel reveal">
+        <div class="panel-decoration" aria-hidden="true">✦</div>
+        <span class="eyebrow">CLINIC PREMIUM</span>
+        <h3>Uma experiência digital pensada para acolher.</h3>
+        <p>Informação, cuidado e praticidade em uma apresentação profissional.</p>
+        <button class="btn btn-outline" type="button" onclick="openAppointment()">Solicitar atendimento</button>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <a href="#inicio" class="logo" aria-label="CLINIC PREMIUM - voltar ao início">
+      <span class="logo-symbol" aria-hidden="true">✦</span><span>CLINIC <strong>PREMIUM</strong></span>
+    </a>
+    <p>© <span id="currentYear"></span> CLINIC PREMIUM. Projeto demonstrativo.</p>
+    <a class="footer-top" href="#inicio">Voltar ao topo ↑</a>
+  </footer>
+
+  <button class="whatsapp-float" type="button" onclick="contactWhatsApp()" aria-label="Conversar pelo WhatsApp">
+    <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false">
+      <path d="M20.5 3.5A11.8 11.8 0 0 0 12.1 0C5.6 0 .3 5.3.3 11.8c0 2.1.6 4.1 1.6 5.9L0 24l6.5-1.7a11.8 11.8 0 0 0 5.6 1.4h.1c6.5 0 11.8-5.3 11.8-11.8 0-3.2-1.2-6.1-3.5-8.4ZM12.1 21.7c-1.8 0-3.5-.5-5-1.4l-.4-.2-3.8 1 1-3.7-.3-.4a9.8 9.8 0 0 1-1.5-5.2c0-5.5 4.5-10 10-10 2.7 0 5.2 1 7.1 2.9a9.9 9.9 0 0 1 2.9 7.1c0 5.4-4.5 9.9-10 9.9Zm5.5-7.4c-.3-.1-1.7-.8-2-.9-.3-.1-.5-.1-.7.2-.2.3-.7.9-.9 1.1-.2.2-.3.2-.6.1-.3-.1-1.2-.5-2.3-1.4-.9-.8-1.4-1.7-1.6-2-.2-.3 0-.4.1-.6l.5-.6c.2-.2.2-.3.3-.5.1-.2 0-.4 0-.5-.1-.1-.7-1.6-.9-2.1-.2-.5-.5-.4-.7-.4h-.6c-.2 0-.5.1-.8.4-.3.3-1 1-1 2.4s1 2.8 1.1 3c.1.2 2 3.1 4.9 4.3.7.3 1.2.5 1.6.6.7.2 1.3.2 1.8.1.5-.1 1.7-.7 1.9-1.4.2-.7.2-1.3.1-1.4-.1-.1-.3-.2-.6-.3Z"/>
+    </svg>
+  </button>
+
+  <div class="modal" id="appointmentModal" aria-hidden="true">
+    <div class="modal-box" role="dialog" aria-modal="true" aria-labelledby="appointmentTitle" aria-describedby="appointmentDescription">
+      <button class="modal-close" type="button" onclick="closeModal('appointmentModal')" aria-label="Fechar janela">×</button>
+      <span class="eyebrow">CONTATO E SOLICITAÇÃO</span>
+      <h2 id="appointmentTitle">Solicite informações</h2>
+      <p class="modal-description" id="appointmentDescription">Preencha os dados básicos. Ao continuar, o WhatsApp será aberto com uma mensagem pronta para você revisar e enviar.</p>
+
+      <form id="appointmentForm">
+        <div class="form-group">
+          <label for="patientName">Nome</label>
+          <input type="text" id="patientName" name="name" autocomplete="name" maxlength="80" placeholder="Como podemos chamar você?" required>
+        </div>
+        <div class="form-group">
+          <label for="patientPhone">Seu telefone</label>
+          <input type="tel" id="patientPhone" name="phone" autocomplete="tel" inputmode="tel" maxlength="20" placeholder="(00) 00000-0000" required>
+        </div>
+        <div class="form-row">
+          <div class="form-group">
+            <label for="specialty">Especialidade</label>
+            <select id="specialty" name="specialty" required>
+              <option value="">Selecione</option>
+              <option>Cardiologia</option><option>Dermatologia</option><option>Ortopedia</option>
+              <option>Clínica geral</option><option>Nutrição</option><option>Psicologia</option>
+              <option>Outra informação</option>
+            </select>
+          </div>
+          <div class="form-group">
+            <label for="appointmentDate">Data desejada (opcional)</label>
+            <input type="date" id="appointmentDate" name="date">
+          </div>
+        </div>
+        <div class="form-group">
+          <label for="appointmentMessage">Observação (opcional)</label>
+          <textarea id="appointmentMessage" name="message" rows="3" maxlength="300" placeholder="Escreva apenas uma observação breve. Não informe sintomas, diagnósticos ou outros dados de saúde."></textarea>
+        </div>
+        <button type="submit" class="btn btn-full">Continuar para o WhatsApp <span>↗</span></button>
+        <small class="form-disclaimer">Esta página não confirma consultas nem armazena seus dados. A solicitação só será enviada se você confirmar o envio no WhatsApp.</small>
+      </form>
+    </div>
+  </div>
+
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+</body>
+</html>
